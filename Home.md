@@ -1,8 +1,15 @@
 # Welcome!
+
 Welcome to the DeCiv-Redux wiki!
 
 # Tips
+
+## Generic
+
+- Food is very scarce in DeCiv. Make sure to look out for and control fresh water tiles such as rivers and lakes.
+
 ## Tile Improvement Shortcuts
+
 | Improvement | Shortcut |
 |:---:|:---:|
 | **F**arm | F |
